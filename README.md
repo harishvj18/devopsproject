@@ -1,5 +1,6 @@
 # ResQCloud — Cloud-Based Emergency Response & Resource Management System
-
+## Team
+- Harish (Team Lead)
 A full-stack, serverless-ready emergency response platform connecting citizens in distress with emergency dispatchers and field rescue teams.
 
 ## Architecture & Tech Stack
